@@ -1,0 +1,7 @@
+# Ignorar datos de la base de datos de Docker
+db_data/
+tienda/db_data/
+
+# Ignorar archivos temporales y de sistema
+.DS_Store
+Thumbs.db
